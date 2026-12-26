@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+:root {
+  --pearl-bg: #fcf6f8;
+  --pearl-glass: rgba(255, 252, 253, 0.72);
+  --pearl-border: rgba(218, 168, 190, 0.48);
+  --plaque-border: rgba(212, 160, 184, 0.56);
+  --bowl-orchid: #724a68;
+  --bowl-orchid-deep: #3d243f;
+  --ink-plum: #341d31;
+  --ink-muted: #78556e;
+  --accent-rose: #d95284;
+  --accent-lilac: #9f81c9;
+  --accent-champagne: #d4b078;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-display-serif {
+    font-family: 'Cormorant Garamond', 'Noto Serif SC', Georgia, serif;
+  }
+
+  .font-plaque {
+    font-family: 'Noto Serif SC', 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .font-mono-spec {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Luminous Ballet-Pearl & Mist Silk Outer Canvas */
+.lab-grid-bg {
+  background-color: #fbf4f7;
+  background-image:
+    linear-gradient(135deg, #fff9fb 0%, #f9edf3 46%, #f1eaf8 100%);
+}
+
+.lab-grid-bg.night-canvas {
+  background-color: #140f20;
+  background-image:
+    linear-gradient(135deg, #171124 0%, #201430 50%, #151226 100%);
+}
+
+/* Subtle couture translucent frosted pearl-glass main board */
+.chassis-surface {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 252, 253, 0.72) 0%,
+    rgba(253, 241, 246, 0.56) 52%,
+    rgba(244, 236, 252, 0.62) 100%
+  );
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    inset 0 -1px 0 rgba(220, 174, 196, 0.25),
+    0 24px 64px rgba(154, 96, 128, 0.16),
+    0 0 0 1px rgba(214, 166, 188, 0.34);
+  backdrop-filter: blur(18px);
+}
+
+.chassis-surface.lamp-velvet {
+  background: linear-gradient(
+    145deg,
+    rgba(42, 28, 56, 0.72) 0%,
+    rgba(30, 20, 44, 0.68) 54%,
+    rgba(24, 18, 38, 0.76) 100%
+  );
+  border: 1.5px solid rgba(232, 198, 224, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 228, 244, 0.22),
+    0 28px 72px rgba(6, 2, 14, 0.62),
+    0 0 0 1px rgba(214, 162, 196, 0.18);
+  backdrop-filter: blur(18px);
+}
+
+/* Frosted Porcelain-Pearl Plaque */
+.enamel-plaque {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 254, 255, 0.92) 0%,
+    rgba(253, 244, 248, 0.88) 100%
+  );
+  border: 1px solid rgba(216, 166, 188, 0.56);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    0 8px 22px rgba(146, 86, 118, 0.12),
+    0 1px 2px rgba(96, 48, 76, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.lamp-velvet .enamel-plaque {
+  background: linear-gradient(
+    160deg,
+    rgba(252, 242, 248, 0.92) 0%,
+    rgba(242, 228, 240, 0.88) 100%
+  );
+}
+
+/* Luminous Jewel-Toned Velvet Orchid-Berry Orbit Stage Bowl */
+.orbit-bowl {
+  background:
+    radial-gradient(ellipse 68% 60% at 50% 42%, rgba(168, 112, 152, 0.72) 0%, rgba(108, 66, 102, 0.94) 50%, rgba(56, 32, 62, 0.98) 100%);
+  box-shadow:
+    inset 0 14px 40px rgba(22, 8, 28, 0.42),
+    inset 0 -10px 28px rgba(250, 214, 232, 0.18),
+    0 0 0 6px rgba(255, 250, 252, 0.9),
+    0 0 0 7.5px rgba(216, 166, 190, 0.65),
+    0 18px 46px rgba(132, 74, 112, 0.28);
+}
+
+.lamp-velvet .orbit-bowl {
+  background:
+    radial-gradient(ellipse 68% 60% at 50% 42%, rgba(134, 82, 132, 0.68) 0%, rgba(68, 38, 76, 0.94) 52%, rgba(28, 14, 36, 0.99) 100%);
+  box-shadow:
+    inset 0 14px 40px rgba(8, 2, 16, 0.62),
+    inset 0 -10px 28px rgba(232, 198, 242, 0.14),
+    0 0 0 6px rgba(216, 178, 214, 0.26),
+    0 0 0 7.5px rgba(154, 106, 164, 0.35),
+    0 18px 48px rgba(0, 0, 0, 0.56);
+}
+
+/* Jewel Rose-Quartz Lacquer Ball (lever & dial knob) */
+.ruby-knob {
+  background:
+    radial-gradient(circle at 30% 24%, #ffd6e6 0%, #ea6a9c 36%, #bd346b 72%, #7a1c44 100%);
+  box-shadow:
+    inset 0 -4px 8px rgba(86, 14, 42, 0.45),
+    inset 0 3px 6px rgba(255, 244, 248, 0.82),
+    0 8px 20px rgba(188, 64, 112, 0.34);
+}
+
+/* Subtle champagne-gold pearl pin dot */
+.rivet-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 30%, #fffaf2 0%, #dfc292 58%, #a67f52 100%);
+  box-shadow: inset 0 -1px 1px rgba(96, 62, 32, 0.25), 0 1px 2px rgba(255, 255, 255, 0.75);
+}
+
+/* Soft floating animation for orbiting accessory chips */
+@keyframes orbit-bob-a {
+  0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+  50% { transform: translateY(-7px) rotate(1.5deg); }
+}
+
+@keyframes orbit-bob-b {
+  0%, 100% { transform: translateY(0px) rotate(1.5deg); }
+  50% { transform: translateY(7px) rotate(-1.5deg); }
+}
+
+@keyframes orbit-spin-burst {
+  0% { transform: rotate(0deg) scale(1); filter: brightness(1); }
+  45% { transform: rotate(185deg) scale(1.03); filter: brightness(1.16); }
+  100% { transform: rotate(360deg) scale(1); filter: brightness(1); }
+}
+
+@keyframes plate-enter {
+  0% { opacity: 0; transform: translateY(10px) scale(0.95); }
+  100% { opacity: 1; transform: translateY(0px) scale(1); }
+}
+
+@keyframes ticket-drop {
+  0% { opacity: 0; transform: translateY(-20px) rotate(-1deg); }
+  100% { opacity: 1; transform: translateY(0px) rotate(0deg); }
+}
+
+.anim-bob-a { animation: orbit-bob-a 5.4s ease-in-out infinite; }
+.anim-bob-b { animation: orbit-bob-b 6.2s ease-in-out infinite; }
+.anim-spin-burst { animation: orbit-spin-burst 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.anim-plate-enter { animation: plate-enter 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.anim-ticket-drop { animation: ticket-drop 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+.orbit-paused .anim-bob-a,
+.orbit-paused .anim-bob-b {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-bob-a,
+  .anim-bob-b,
+  .anim-spin-burst,
+  .anim-plate-enter,
+  .anim-ticket-drop {
+    animation: none !important;
+  }
+}
+
+/* Vintage perforated pearl receipt edge */
+.receipt-paper {
+  background:
+    radial-gradient(circle at 8px 0, transparent 4px, #fff8fa 4.5px) top left / 16px 8px repeat-x,
+    radial-gradient(circle at 8px 100%, transparent 4px, #fff8fa 4.5px) bottom left / 16px 8px repeat-x,
+    linear-gradient(180deg, #fff8fa 0%, #f9edf2 100%);
+  background-repeat: repeat-x, repeat-x, no-repeat;
+  background-position: top, bottom, center;
+  background-size: 16px 8px, 16px 8px, 100% calc(100% - 14px);
+}
+
+/* Custom sleek scrollbar inside drawers & rack */
+.muse-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.muse-scroll::-webkit-scrollbar-track {
+  background: rgba(186, 128, 156, 0.1);
+  border-radius: 9999px;
+}
+.muse-scroll::-webkit-scrollbar-thumb {
+  background: rgba(206, 120, 158, 0.38);
+  border-radius: 9999px;
+}
+.muse-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(206, 104, 148, 0.6);
+}
+
+/* Print only the receipt ticket when clicking Print */
+@media print {
+  body * { visibility: hidden; }
+  #muse-printable-ticket,
+  #muse-printable-ticket * { visibility: visible; }
+  #muse-printable-ticket {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 360px;
+    height: fit-content;
+    box-shadow: none !important;
+  }
+}

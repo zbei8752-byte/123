@@ -1,0 +1,6 @@
+{
+  "name": "MUSE 引力衣橱 · Gravity Wardrobe",
+  "description": "粉色复古引力实验室主题的互动电子衣橱：旋转天气罗盘、拨动心情指针、调节社交能量，拉动拉杆让引力决定今天穿哪一套，内含16套手绘水彩穿搭参考图、叠穿搭配台、穿搭手账与G-001小票打印机。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
